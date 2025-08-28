@@ -1,0 +1,1 @@
+py train.py --img 640 --batch 16 --epochs 100 --data "C:\\Users\\Vigneshkumaran\\Machine_Learning_Works\\Drone_Folder\\data.yaml" --cfg models/yolov5s.yaml --weights yolov5s.pt --name my_yolov5_model
